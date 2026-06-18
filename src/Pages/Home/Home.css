@@ -1,0 +1,86 @@
+
+.Home_section{
+    /* height: 100vh; */
+    display: flex;;
+    align-items: center;
+  
+   
+}
+
+.Home_part{
+    justify-content: center;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+}
+
+
+
+.Hero_section {
+  display: flex;
+  justify-content: center;
+  
+}
+.Hero_section_img img{
+    max-width: 100%;
+  
+}
+
+.Hero_section_content{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left:5%;
+}
+.Hero_section_content h1{
+   font-weight: 600;
+}
+
+.Hero__para_content{
+    width: 80%;
+    margin-top: 10px;
+}
+
+.end-crypt-text{
+    color: rgb(43, 199, 226);
+    font-weight: 600;
+   background-color: rgba(173, 216, 230, 0.345);
+    width: fit-content;
+    border-radius: 20px;
+    padding-inline: 9px;
+    border: 1px solid rgba(245, 245, 245, 0.708);
+}
+
+.title_span{
+    color: rgba(17, 238, 84, 0.615);
+}
+
+/* // animation  */
+
+
+.floating{
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(15px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+.downloade_button{
+    background-color:rgba(17, 238, 84, 0.615);
+    padding: 10px;
+    border-radius:10px;
+    border:1px solid white;
+    box-shadow: 0px 0px 5px rgba(255, 255, 255, 0.344);
+    font-size: clamp(8px,5vw,13px);
+    color: rgb(4, 4, 4);
+   
+}

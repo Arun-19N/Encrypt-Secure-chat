@@ -1,0 +1,17 @@
+
+.h1{
+    font-size: clamp(40px,5vw, 90px) !important;
+}
+
+p{
+     font-size: clamp(12px,3vw, 20px);
+    font-weight: 600;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+    font-family:'Pliant',FiraSans;
+}
